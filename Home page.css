@@ -1,0 +1,344 @@
+   /* Global Styles */
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #fffafc;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+  }
+  
+  /* Header */
+  header {
+    background-color: #faf3f3;
+    padding: 20px 0;
+    border-bottom: 1px solid #e8e8e8;
+  }
+  
+  .logo {
+    font-size: 2rem;
+    color: #ab63a0;
+    font-weight: 600;
+  }
+  
+  nav {
+    margin-top: 10px;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #6d5d6e;
+    font-weight: 500;
+  }
+  
+  .nav-links a:hover {
+    color: #ab63a0;
+  }
+  
+  /* Hero Section */
+  .hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.hero::before,
+.hero::after,
+.hero .bg3 {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  animation: backgroundFade 18s infinite;
+  z-index: 0;
+}
+
+/* Individual background layers */
+.hero::before {
+  background-image: url('new resin.jpg');
+  animation-delay: 0s;
+}
+
+.hero::after {
+  background-image: url('closeup-shot-abstract-patterns-created-with-bright-paints-mixed-water.jpg');
+  animation-delay: 6s;
+}
+
+.hero .bg3 {
+  background-image: url('green-marble-swirl-background-diy-flowing-texture-experimental-art.jpg');
+  animation-delay: 12s;
+  position: absolute;
+}
+
+/* Keyframes to cycle through 3 images */
+@keyframes backgroundFade {
+  0%, 30% {
+    opacity: 1;
+  }
+  33%, 100% {
+    opacity: 0;
+  }
+}
+  
+.hero-text {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    color: rgb(255, 255, 255);
+
+    /*  ADDED: Animation trigger for container */
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.2s;
+    opacity: 0;
+  }
+
+  .hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+
+    /* Animated header */
+    animation: slideUp 1s ease forwards;
+    animation-delay: 0.4s;
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+
+    /* ADDED: Animated paragraph */
+    animation: slideUp 1s ease forwards;
+    animation-delay: 0.6s;
+    opacity: 0;
+    transform: translateY(30px);
+  }
+.hero .btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #ab63a0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.hero .btn:hover {
+   
+    background-color: #d65151;
+  
+}
+  .hero .btn {
+    /* <-- ADDED: Animated button */
+    animation: fadeIn 1s ease forwards;
+    animation-delay: 0.8s;
+    opacity: 0;
+  }
+
+  /* <-- ADDED: Keyframes */
+  @keyframes slideUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+    }
+  }
+
+  /* Products Section */
+  .products {
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .products h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #6d5d6e;
+  }
+  
+  .product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+  }
+  
+  .product-card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    max-width: 300px;
+    transition: transform 0.3s ease;
+  }
+  
+  .product-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .product-card img {
+    width: 100%;
+    display: block;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .product-info {
+    padding: 20px;
+  }
+  
+  .price {
+    color: #ab63a0;
+    font-weight: bold;
+    margin: 10px 0;
+  }
+  .products .btn{
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #ab63a0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #faf3f3;
+    color: #444444;
+    padding: 60px 20px 30px;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .footer h2, .footer h4 {
+    color: #f7aeae;
+    margin-bottom: 15px;
+  }
+  
+  .footer ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer ul li a {
+    color: #666666;
+    text-decoration: none;
+    display: block;
+    margin: 5px 0;
+    transition: color 0.3s;
+  }
+  
+  .footer ul li a:hover {
+    color: #ffffff;
+  }
+  
+  .footer p {
+    color: #6d6c6c;
+    margin: 8px 0;
+  }
+  
+  .social-icons a img {
+    width: 24px;
+    margin: 8px 8px 0 0;
+    vertical-align: middle;
+  }
+  
+  .footer-newsletter form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .footer-newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    font-size: 14px;
+  }
+  
+  .footer-newsletter button {
+    padding: 10px;
+    background-color: #ff6f61;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .footer-newsletter button:hover {
+    background-color: #ff3b2e;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #5e5d5d;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero h2 {
+      font-size: 2rem;
+    }
+  
+    .product-grid {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  

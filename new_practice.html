@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*time-table*/
+        .timetable{
+            width: 100;
+            margin: 20px;
+            padding: 0px;
+            border-collapse: collapse;
+        }
+        .timetable th, .timetable td{
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        .timetable th{
+            background-color: bisque;
+        }
+        .timetable td{
+            background-color: darkgoldenrod;
+        }
+    </style>
+</head>
+<body>
+    <h1>welcome to my page</h1>
+    <p>This is practice page for web development!</p>
+    <a href="http://drive.google.com/file/d/16UWVQgfu1ZUC12TWgtQvCHcxQMm3LnEQ/view">Lab assignements!</a>
+    <img src="https://miro.medium.com/v2/resize:fit:960/1*0WDqECSWiU6N41iBQc3KPQ.png" alt="image" width="400" height="200">
+    <ul>
+        <li>Html</li>
+        <li>CSS</li>
+        <li>Java_script</li>
+    </ul>
+    <ol>
+        <li>Html</li>
+        <li>CSS</li>
+        <li>Java_script</li>
+    </ol>
+
+    <marquee behavior="scroll" direction="left" scrollamount="8" bgcolor="lightblue" >
+        Welcome to login page,  please enter your details!
+    </marquee>
+    <iframe src="https://drive.google.com/file/d/16UWVQgfu1ZUC12TWgtQvCHcxQMm3LnEQ/view" frameborder="5" height="400" width="800"></iframe>
+
+    <div id="login-section">
+    <h2>Login form</h2>
+    <form action="submit form" method="post">
+        Name:<input type="text" id="Name" name="username" required><br>
+        Email:<input type="email" id="Email" name="usermail" required><br>
+         Gender:<input type="radio" id="Gender" name="usergender">Male
+                <input type="radio" id="Gender" name="usergender">Female<br>
+                 phone no:<input type="text" id="phone" name="userphone" pattern="[0-9]{10}" required><br>
+                 <button type="submit">submit</button>
+    </form>
+    </div>
+
+    <table class="timetable">
+        <tr>
+            <th>Day/time</th>
+            <th>9:00 - 10:00 AM</th>
+            <th>10:00 - 11:00 AM</th>
+            <th>11:00 - 12:00 PM</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>maths</td>
+            <td>science</td>
+            <td>english</td>
+        </tr>
+    </table>
+</body>
+</html>

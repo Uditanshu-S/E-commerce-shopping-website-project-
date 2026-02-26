@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@keyframes moveBox {
+  0%   { left: 0px; background-color: red; }
+  50%  { left: 100px; background-color: blue; }
+  100% { left: 0px; background-color: red; }
+
+   0%   { right: 0px; background-color: red; }
+  50%  { right: 100px; background-color: blue; }
+  100% { right: 0px; background-color: red; }
+}
+
+
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  animation: moveBox 4s infinite;
+}
+</style>
+</head>
+<body>
+
+    <label for="fruit">Choose a fruit:</label>
+<select name="fruit" id="fruit">
+  <option value="apple">Apple</option>
+  <option value="banana">Banana</option>
+  <option value="orange">Orange</option>
+</select><br>
+
+<label for="browser">Choose or enter a browser:</label>
+<input list="browsers" name="browser" id="browser">
+
+<datalist id="browsers">
+  <option value="Chrome">
+  <option value="Firefox">
+  <option value="Safari">
+  <option value="Edge">
+</datalist><br> 
+
+
+<div class="box"></div>
+
+</body>
+</html>

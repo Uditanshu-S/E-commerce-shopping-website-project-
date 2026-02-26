@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login form</title>
+</head>
+<body>
+    <div class="login">
+    <h2>Login_form</h2>
+    <input type="text" id="username" placeholder="username"><br>
+    <input type="text" id="password" placeholder="password"><br>
+    <button onclick="login()">Login</button>
+    <div class="message" id="message"></div>
+    </div>
+
+    <p id="para"></p>
+    <script>
+        function login(){ 
+            const username =
+            document.getElementById("username").value;
+            const password = 
+            document.getElementById("password").value;
+
+            if(username === "vedant shaniware" && password === "vedant@1234")
+        {
+            document.getElementById("message").style.color = "green";
+            document.getElementById("message").innerText = "login successfull";
+            alert("login successful!");
+        }
+        else
+        {
+            document.getElementById("message").style.color = "red";
+            document.getElementById("message").innerText = "login unsuccessfil!";
+            alert("login unsuccessful!");
+        }
+        var result = "username:" + username + "<br>" + "password:" + password;
+        document.getElementById("para").innerHTML = result;
+        }
+    </script>
+</body>
+</html>
